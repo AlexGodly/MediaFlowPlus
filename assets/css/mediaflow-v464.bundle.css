@@ -1,4 +1,4 @@
-/* MediaFlow v463 stylesheet bundle: 227 sources, original cascade order. */
+/* MediaFlow v464 stylesheet bundle: 228 sources, original cascade order. */
 /* --- assets/css/00-foundation.css --- */
 /* MediaFlow v215 modular stylesheet
    Source: stable MediaFlow v201 style blocks 0-2
@@ -25996,4 +25996,14 @@ div.mf579-next-part{display:inline-block;padding:4px 10px;border-radius:999px;ba
 .mf582-tl-sum{color:var(--text-dim,var(--muted));font-size:12px}
 .mf582-tl-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 @media (max-width:420px){.mf582-tl-actions{grid-template-columns:1fr}}
+
+/* --- assets/css/310-v583-release.css --- */
+/* MediaFlow v583 — the MediaFlow system's goal on the task progress card. */
+.mf583-sys{display:flex;flex-direction:column;gap:4px;margin:6px 0 2px;font-size:12px}
+.mf583-sys-text{color:var(--text-dim,var(--muted))}
+.mf583-sys-text b{color:var(--text);font-weight:800}
+.mf583-sys-track{position:relative;display:block;height:5px;border-radius:999px;background:color-mix(in srgb,var(--text) 10%,transparent);overflow:hidden}
+.mf583-sys-track em{position:absolute;inset:0 auto 0 0;background:color-mix(in srgb,var(--flow) 45%,transparent);border-radius:inherit;transition:width .35s ease}
+.mf583-sys-track i{position:absolute;inset:0 auto 0 0;background:var(--flow);border-radius:inherit}
+.mf397-progress.compact .mf583-sys{display:none}
 
