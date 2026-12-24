@@ -1,4 +1,4 @@
-/* MediaFlow v464 stylesheet bundle: 228 sources, original cascade order. */
+/* MediaFlow v465 stylesheet bundle: 228 sources, original cascade order. */
 /* --- assets/css/00-foundation.css --- */
 /* MediaFlow v215 modular stylesheet
    Source: stable MediaFlow v201 style blocks 0-2
@@ -26006,4 +26006,5 @@ div.mf579-next-part{display:inline-block;padding:4px 10px;border-radius:999px;ba
 .mf583-sys-track em{position:absolute;inset:0 auto 0 0;background:color-mix(in srgb,var(--flow) 45%,transparent);border-radius:inherit;transition:width .35s ease}
 .mf583-sys-track i{position:absolute;inset:0 auto 0 0;background:var(--flow);border-radius:inherit}
 .mf397-progress.compact .mf583-sys{display:none}
+.mf584-sys-tier{color:var(--flow);font-size:11px;font-weight:800;letter-spacing:.06em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
